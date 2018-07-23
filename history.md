@@ -11,3 +11,4 @@ composer require doctrine
 
 composer require willdurand/hateoas-bundle
 
+composer require friendsofsymfony/rest-bundle
