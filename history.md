@@ -8,3 +8,6 @@ Configuration de config/csa_guzzle.yaml
 composer require web-server-bundle --dev
 
 composer require doctrine
+
+composer require willdurand/hateoas-bundle
+
